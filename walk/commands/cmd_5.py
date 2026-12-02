@@ -1,0 +1,6 @@
+exec(open(str(work.parent/'helpers.py')).read())
+out.append(page.url)
+out.append(json.dumps(snap()))
+out.append(buttons())
+page.screenshot(path=str(work/'05_step.png'))
+out.append(json.dumps(guard.summary()))

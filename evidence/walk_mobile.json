@@ -1,0 +1,117 @@
+{
+ "site": "https://fundingfred.com/business-loans",
+ "date_utc": "2026-12-02",
+ "started_utc": "2026-12-02T13:07:53Z",
+ "ended_utc": "2026-12-02T13:11:45Z",
+ "browser": "Chromium 151.0.7922.34, iPhone 13 emulation, 390x664 CSS px viewport",
+ "cache": "cold (new browser context)",
+ "network": "no throttling, fibre connection in France",
+ "trials": 1,
+ "path": "CTA \"Check Eligibility Now\" > Working Capital > \u00a350k > 2 years > Limited Company",
+ "cookies": "Banner: \"Let me choose\", both optional switches set off (Site statistics was on by default), \"Save choices\". Step 1 card: \"No thanks\".",
+ "stopped_at": {
+  "progress": "33% COMPLETE",
+  "question": "What is your business name?",
+  "reason": "first question about identity; nothing typed"
+ },
+ "progress_seen": [
+  "7%",
+  "13%",
+  "20%",
+  "27%",
+  "33%"
+ ],
+ "step1_fold": {
+  "fold_px": 664,
+  "option_height_px": 66,
+  "options": 10,
+  "with_card": {
+   "first_option_top_px": 526,
+   "fully_visible": 1,
+   "partly_visible": 1
+  },
+  "without_card": {
+   "first_option_top_px": 308,
+   "fully_visible": 4,
+   "partly_visible": 1
+  }
+ },
+ "step2_layout": {
+  "presets_bottom_px": 350,
+  "input_bottom_px": 430,
+  "presets_auto_advance": true,
+  "amount_input_inputmode": "numeric"
+ },
+ "transitions": [
+  {
+   "answer": "purpose: Working Capital",
+   "action_to_next_question_s": 1.103,
+   "veil_seen": true
+  },
+  {
+   "answer": "amount: \u00a350k preset (auto-advances)",
+   "action_to_next_question_s": null,
+   "note": "not captured: preset click advanced on its own, still on amount screen with overlay at +0.5 s"
+  },
+  {
+   "answer": "term: 2 years",
+   "action_to_next_question_s": 0.847,
+   "veil_seen": false
+  },
+  {
+   "answer": "company type: Limited Company",
+   "action_to_next_question_s": 1.698,
+   "veil_seen": true
+  }
+ ],
+ "transition_summary_s": {
+  "n": 3,
+  "median": 1.103,
+  "min": 0.847,
+  "max": 1.698
+ },
+ "guard": {
+  "attempted": 143,
+  "blocked": 28,
+  "blocked_by_endpoint": {
+   "POST /api/funnel-events": 8,
+   "POST /api/consent": 2,
+   "POST /api/server-pageview": 6,
+   "GET /api/settings/loans-warehouse-additional-questions": 3,
+   "GET /api/settings/home-address-tenure": 3,
+   "POST /api/experiments/assign": 5,
+   "POST /api/application-started": 1
+  },
+  "completed": 95,
+  "completed_hosts": {
+   "fundingfred.com": 95
+  },
+  "completed_methods": {
+   "GET": 95
+  },
+  "websockets_opened": 0,
+  "leaks": 0,
+  "accounting": {
+   "attempted": 143,
+   "stopped_by_guard": 28,
+   "completed": 95,
+   "cancelled_by_the_page": 4,
+   "cancelled_by_the_page_kind": [
+    "fetch GET net::ERR_ABORTED"
+   ],
+   "no_recorded_end": 16,
+   "no_recorded_end_kind": [
+    "script GET"
+   ],
+   "allowed_methods": {
+    "GET": 115
+   },
+   "allowed_hosts": {
+    "fundingfred.com": 115
+   },
+   "requests_on_the_wire_the_guard_never_decided_on": 0,
+   "note": "This walk ran with the guard of 2 December 2026, which let allowed requests continue; a redirect would not have been re-checked. None shows in the log: every completed or failed request is a URL the guard decided on. The guard now follows and checks each redirect hop itself."
+  }
+ },
+ "console_errors_other_than_blocked_calls": []
+}

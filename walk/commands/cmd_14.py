@@ -1,0 +1,5 @@
+exec(open(str(work.parent/'stepcmd.py')).read())
+do_step('company type: Limited Company', lambda: page.locator('button').filter(has_text='Limited Company').first.click(), 's5')
+page.screenshot(path=str(work/'s5_full.png'), full_page=True)
+out.append(page.evaluate("() => [...document.querySelectorAll('input')].map(i=>({type:i.type, ph:i.placeholder, im:i.inputMode, ac:i.autocomplete, name:i.name, top:Math.round(i.getBoundingClientRect().top)}))"))
+out.append(json.dumps([a for a in guard.attempts if not a['allowed']][-4:]))

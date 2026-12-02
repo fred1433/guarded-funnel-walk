@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Funding Fred, mobile: keep the cookie refusal, free the first question</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+
+<header class="mast">
+  <p class="for">Funding Fred UK, the first question on a phone<br><span>Walked and built on 2 December 2026</span></p>
+</header>
+
+<main>
+<section class="change" aria-labelledby="t-change">
+  <div class="intro">
+    <h1 id="t-change">Keep the cookie refusal, free the first question</h1>
+    <p class="claim" id="claim"><b><span>1</span> → <span>4</span></b> answers fully visible <i>in this guarded 390 × 664 walkthrough</i></p>
+    <p class="lede">In this guarded mobile walkthrough, a second cookie question appeared after both optional settings were switched off on the banner. It sat above the first question, with 1 of its 10 answers fully visible. The proposed version keeps the banner refusal: no second ask, cookie settings one tap away.</p>
+  </div>
+
+  <div class="stage">
+    <div class="controls">
+      <div class="switch" role="group" aria-label="Show version">
+        <button type="button" class="seg" data-v="current" aria-pressed="true">Current</button>
+        <button type="button" class="seg" data-v="proposed" aria-pressed="false">Proposed</button>
+      </div>
+      <button type="button" class="reset" id="reset" hidden>Reset</button>
+    </div>
+    <p class="tag" id="phone-tag">Reconstruction of the public screen, not their code</p>
+
+    <div class="phone-wrap" id="phone-wrap">
+      <div class="phone" id="phone" data-v="current" data-step="1">
+        <div class="screen" id="screen">
+          <div class="cardslot" id="cardslot" aria-hidden="false">
+            <section class="ckcard" aria-label="Cookie choice">
+              <h2>One quick question before you continue</h2>
+              <p>Allowing cookies lets us see which ad or article helped you find us, so we spend less on the ones that don't. We won't ask again.</p>
+              <div class="ckbtns"><button type="button" data-ck="allow">Allow</button><button type="button" data-ck="no">No thanks</button></div>
+            </section>
+          </div>
+          <div class="fhead">
+            <button type="button" class="back" id="back" hidden>Back</button>
+            <button type="button" class="cklink" id="cklink" hidden>Cookie settings</button>
+            <span class="pct" id="pct">7% complete</span>
+            <span class="sect">Business details</span>
+            <div class="bars"><i style="--f:21%" id="bar1"></i><i></i><i></i></div>
+          </div>
+          <div class="cksheet" id="cksheet" hidden>
+            <p><b>Cookie settings</b> Set on the banner; change them here.</p>
+            <p class="row"><span id="ck-ads-l">Ads &amp; measurement</span><button type="button" class="tgl" role="switch" aria-checked="false" aria-labelledby="ck-ads-l" data-pref="ads"><em>Off</em></button></p>
+            <p class="row"><span id="ck-stats-l">Site statistics</span><button type="button" class="tgl" role="switch" aria-checked="false" aria-labelledby="ck-stats-l" data-pref="stats"><em>Off</em></button></p>
+            <button type="button" id="cksheet-close">Done</button>
+          </div>
+
+          <div class="fstep" id="step1">
+            <div class="qhead">
+              <h3>What will you use the funding for?</h3>
+              <p>Pick one, we'll use this to match you with the right lenders. You can change it later.</p>
+              <p class="trust">No credit impact, 50+ lenders, no paperwork</p>
+            </div>
+            <div class="opts" id="opts1">
+              <button type="button" class="opt" data-p="Working Capital"><b>Popular</b>Working Capital</button>
+              <button type="button" class="opt" data-p="Expansion">Expansion</button>
+              <button type="button" class="opt" data-p="Purchase Stock">Purchase Stock</button>
+              <button type="button" class="opt" data-p="Purchase Equipment">Purchase Equipment</button>
+              <button type="button" class="opt" data-p="Purchase Vehicle">Purchase Vehicle</button>
+              <button type="button" class="opt" data-p="Refurbishment">Refurbishment</button>
+              <button type="button" class="opt" data-p="Marketing">Marketing</button>
+              <button type="button" class="opt" data-p="Paying Bills">Paying Bills</button>
+              <button type="button" class="opt" data-p="Refinance Debt">Refinance Debt</button>
+              <button type="button" class="opt" data-p="Other">Other</button>
+            </div>
+          </div>
+
+          <div class="fstep" id="step2" hidden>
+            <div class="qhead q2"><h3>How much do you need?</h3></div>
+            <div class="presets" id="opts2">
+              <button type="button" class="pre" data-a="£10k">£10k</button><button type="button" class="pre" data-a="£25k">£25k</button><button type="button" class="pre" data-a="£50k">£50k</button>
+              <button type="button" class="pre" data-a="£100k">£100k</button><button type="button" class="pre" data-a="£250k">£250k</button><button type="button" class="pre" data-a="£500k">£500k</button>
+            </div>
+            <div class="amount"><span>£</span><input type="text" inputmode="numeric" maxlength="9" placeholder="150,000" aria-label="Amount, £10,000 to £1,000,000" id="amount"></div>
+            <button type="button" class="cont" id="cont">Continue</button>
+          </div>
+
+          <div class="fstep" id="step3" hidden>
+            <div class="qhead q2"><h3>Choose your term</h3></div>
+            <p class="endnote">The reconstruction stops here. On the public site the walk went on to 33%, the business-name question.</p>
+            <button type="button" class="restart" id="restart">Start again</button>
+          </div>
+        </div>
+        <div class="fold" aria-hidden="true"><span>Fold in this 390 × 664 emulation</span></div>
+      </div>
+    </div>
+
+    <p class="picked" id="picked" aria-live="polite"></p>
+  </div>
+
+  <aside class="notes">
+    <div class="count" aria-live="polite">
+      <p class="big"><span id="seen">1</span> of <span id="total">10</span></p>
+      <p id="seen-label">answers fully visible without scrolling on this screen</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Observed in the walk</dt><dd>With the card, the first answer starts at 526 px: 1 of 10 is fully above the 664 px fold of the emulation. After “No thanks”, the same screen starts at 308 px and 4 are.</dd></div>
+      <div><dt>Proposed variation</dt><dd>One change: the banner refusal stands, so the card does not show. A “Cookie settings” link at the top of the form keeps the choice one tap away. Same questions, answers and order.</dd></div>
+      <div><dt>Why not ask again</dt><dd>The ICO's updated guidance, as <a href="https://www.womblebonddickinson.com/uk/insights/articles-and-briefings/new-exceptions-non-intrusive-cookies-icos-updated-guidance-has">summarised by Womble Bond Dickinson</a> on 22 May 2026, recommends about six months as a sensible interval before asking for consent again, especially after a refusal. See also the ICO's <a href="https://ico.org.uk/media2/mufgyf25/mind-your-banners-the-icos-approach-to-sats.pdf">“Mind your banners”</a>.</dd></div>
+      <div><dt>What it costs you</dt><dd>Fewer of those who refused become visitors whose ad or article you can see, so less signal for ad spend among them. That is probably why the card is there. The test prices the extra leads; the signal you give up (today's Allow rate on the card × what an attributed conversion is worth to your bidding) is estimated apart.</dd></div>
+      <div><dt>Limits</dt><dd>Earlier, when the banner choice was saved, the guard had stopped the call that records it (<code>/api/consent</code>); as the first question loaded, it stopped a test-assignment call (<code>/api/experiments/assign</code>). Either may have changed whether the card shows. Nothing recorded says whether a second ask after a refusal is intended. One walk, emulated; a real phone keyboard was not observed.</dd></div>
+    </dl>
+  </aside>
+
+  <figure class="rail" aria-labelledby="t-rail">
+    <figcaption id="t-rail"><span class="lbl">Observed on the public site</span> The walk, on their own progress bar. One guarded walk, emulated iPhone 13, 2 December 2026.</figcaption>
+    <ol class="ticks">
+      <li data-p="0"><button type="button" class="shot" data-img="img/landing.jpg" data-cap="Landing page with the cookie banner, before any choice"><img src="img/landing.jpg" alt="Landing page with cookie banner" loading="lazy" width="390" height="664"></button><p><b>Landing</b> Cookie banner. “Let me choose”, both optional switches off, saved.</p></li>
+      <li data-p="7" class="here"><button type="button" class="shot" data-img="img/step1-card.jpg" data-cap="7% complete: the second cookie question above the first question"><img src="img/step1-card.jpg" alt="Step at 7% with the cookie card" loading="lazy" width="390" height="664"></button><p><b>7%</b> Purpose. A second cookie question above it; “No thanks”. <em>Rebuilt in the phone.</em></p></li>
+      <li data-p="13"><button type="button" class="shot" data-img="img/step2.jpg" data-cap="13% complete: amount"><img src="img/step2.jpg" alt="Step at 13%, amount" loading="lazy" width="390" height="664"></button><p><b>13%</b> Amount. Reached 1.10 s after choosing a purpose, behind a loading veil.</p></li>
+      <li data-p="20"><button type="button" class="shot" data-img="img/step3.jpg" data-cap="20% complete: term"><img src="img/step3.jpg" alt="Step at 20%, term" loading="lazy" width="390" height="664"></button><p><b>20%</b> Term. Reached after the £50k preset, which advances on its own; not timed.</p></li>
+      <li data-p="27"><button type="button" class="shot" data-img="img/step4.jpg" data-cap="27% complete: company type"><img src="img/step4.jpg" alt="Step at 27%, company type" loading="lazy" width="390" height="664"></button><p><b>27%</b> Company type. Reached 0.85 s after choosing a term; no veil seen.</p></li>
+      <li data-p="33" class="stop"><button type="button" class="shot" data-img="img/step5.jpg" data-cap="33% complete: business name, where the walk stopped"><img src="img/step5.jpg" alt="Step at 33%, business name" loading="lazy" width="390" height="664"></button><p><b>33%, walk stops</b> Business name. Reached 1.70 s after choosing Limited Company, behind a veil. Nothing typed.</p></li>
+    </ol>
+    <p class="railnote">From an answer to the next question: median 1.10 s, range 0.85 to 1.70 s, three timed steps of one walk, with their <code>/api/</code> calls blocked. 34% to 100% not walked.</p>
+  </figure>
+</section>
+
+<section class="judge" aria-labelledby="t-judge">
+  <h2 id="t-judge">How to judge it: net lead revenue per visitor, not completed forms</h2>
+
+  <div class="slip" id="slip">
+    <p class="lbl warn">Illustrative data, not Funding Fred's</p>
+    <h3>Readout</h3>
+    <p class="slipsub">12,000 made-up phone visitors who refused optional cookies, assigned by a stable hash. Lead prices are invented. The proposed arm answers the first question more often and completes more applications. The readout says:</p>
+    <p class="stamp" id="stamp">Illustrative guardrail breached; revenue inconclusive.</p>
+    <p class="main" id="main"></p>
+    <ul class="why" id="why"></ul>
+    <div class="tabwrap">
+      <table class="tab" id="tab">
+        <thead><tr><th scope="col"></th><th scope="col">Current</th><th scope="col">Proposed</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <fieldset class="breakers">
+      <legend>Try to break it</legend>
+      <label><input type="checkbox" data-break="replay"> Deliver 200 events twice</label>
+      <label><input type="checkbox" data-break="reexpose"> Expose 150 visitors again, with new event ids</label>
+      <label><input type="checkbox" data-break="split"> Lose a quarter of the proposed arm's exposures</label>
+      <label><input type="checkbox" data-break="orphan"> Add a £60 lead sale with no assignment</label>
+      <label><input type="checkbox" data-break="wrongarm"> Tag one sale with the other arm</label>
+    </fieldset>
+  </div>
+
+  <div class="protocol">
+    <p class="lbl">Proposed variation, protocol</p>
+    <dl class="proto">
+      <div><dt>First</dt><dd>If the card shows because a refusal is not being stored, that part is a fix, not a test to win.</dd></div>
+      <div><dt>Hypothesis</dt><dd>Keeping the banner refusal, with no second cookie question, lets more phone visitors answer the first question and finish, and raises net lead revenue per assigned visitor. The ad signal the card brings back is weighed apart.</dd></div>
+      <div><dt>Who is in it</dt><dd>Phone visitors who refused optional cookies on the banner and reach the first question. Assigned once, before the card would show. How they are assigned and counted while their refusal stands is for your compliance review to settle first.</dd></div>
+      <div><dt>Primary metric</dt><dd>Net billable lead revenue per assigned visitor: leads sold, each to one buyer, less credits and refunds, over a window fixed before the start. An unsold lead counts zero; every assigned visitor counts, finished or not; never the loan amount. <span class="src">Lead sales, not a revenue share: “each one sold to one buyer only” and “Prices are per lead”, <a href="https://luckygrowthpartners.com/uk">luckygrowthpartners.com/uk</a>, read 2 December 2026.</span></dd></div>
+      <div><dt>Along the way</dt><dd>First question answered, application started, completed, qualified, sold.</dd></div>
+      <div><dt>Guardrails</dt><dd>Share of completed applications that qualify (an illustrative 2-point limit here); leads flagged and replaced; duplicate applications; blocking errors; load on whoever handles applications.</dd></div>
+      <div><dt>When it stops</dt><dd>
+        <ol class="stoprule">
+          <li>Assignment runs whole weeks, fixed in advance.</li>
+          <li>Then a wait, fixed in advance, for leads to sell and credits to settle before reading revenue.</li>
+          <li>A hard maximum; reaching it without a clear result ends the test.</li>
+          <li>“Inconclusive” is an allowed answer, and the current version stays.</li>
+          <li>Paused, not read, if the split drifts, events go missing or revenue cannot be tied to a visitor.</li>
+        </ol>
+        No stopping at the first good-looking day.</dd></div>
+    </dl>
+
+    <div class="calc" id="calc">
+      <h3>Sample size, for the first question</h3>
+      <p class="calcnote">Sized on the step the change acts on. Sizing net lead revenue per visitor needs the real variance of revenue per visitor, which only your data has.</p>
+      <div class="inputs">
+        <label><span>Answered the first question, per assigned visitor <i>assumption</i></span><input type="number" id="c-p1" value="70" min="0.1" max="99" step="0.1"><em>%</em></label>
+        <label><span>Smallest lift worth detecting <i>relative</i></span><input type="number" id="c-mde" value="3" min="0.5" max="200" step="0.5"><em>%</em></label>
+        <label><span>Alpha, two-sided</span><input type="number" id="c-alpha" value="5" min="0.1" max="20" step="0.1"><em>%</em></label>
+        <label><span>Power</span><input type="number" id="c-power" value="80" min="50" max="99" step="1"><em>%</em></label>
+        <label><span>Share sent to proposed</span><input type="number" id="c-share" value="50" min="5" max="95" step="5"><em>%</em></label>
+        <label><span>Eligible visitors a day <i>yours</i></span><input type="number" id="c-daily" min="1" step="10" placeholder="your count"><em>/day</em></label>
+      </div>
+      <p class="pub">Left empty on purpose: nothing public says how many phone visitors refuse optional cookies and reach this question. Enter your count to get a duration.</p>
+      <output class="res" id="c-out" aria-live="polite"></output>
+    </div>
+  </div>
+</section>
+
+<section class="more" aria-label="Details">
+  <details>
+    <summary>One more thing the walk showed</summary>
+    <dl class="lead3">
+      <dt>Observed</dt><dd>On two of the three timed steps a loading veil covered the screen before the next question (1.10 s and 1.70 s); the 0.85 s step showed none. Measured with their <code>/api/</code> calls blocked, which may change these waits.</dd>
+      <dt>Hypothesis</dt><dd>Showing the next question at once, while the answer saves behind it, keeps more visitors moving to the business-name step.</dd>
+      <dt>Needed to rank it</dt><dd>Your per-step timings and exits on phones, to see whether the slow steps are the ones people leave.</dd>
+    </dl>
+  </details>
+
+  <details>
+    <summary>How this was measured, and what reached your site</summary>
+    <div class="how">
+      <p><b>Stopped in the browser.</b> Before the first page loaded, the browser was set to stop, on the device, every non-GET request, every request to another host, and every <code>/api/</code> call on fundingfred.com. In the walk it stopped 28 calls: 8 funnel events (all on the landing page), 6 server page views, 5 test assignments, 2 consent records, six settings reads (two endpoints, three each) and the one “application started” that the company-type answer fires. No analytics or conversion call left the browser, and nothing was submitted.</p>
+      <p><b>What reached your site.</b> The page attempted 143 requests. Besides the 28 stopped, 95 GET requests for the page itself completed on fundingfred.com, so your servers did see these page loads. The page cancelled 4 page-data GETs itself, and 16 GETs for script files have no recorded end. All 115 that were let through were GETs to fundingfred.com, and no request to another host was attempted. Every completed or failed request is one the guard decided on, so the log shows no redirect; the guard now also checks each redirect hop itself, and a local test proves a redirect to a collector is stopped. Plus three landing loads for timing: 125 GETs completed, 14 event calls stopped.</p>
+      <p><b>What was not done.</b> No form submitted, nothing typed, no company searched, no login. Optional cookies refused. The six settings reads stopped under <code>/api/</code> may change questions after the stopping point.</p>
+      <p><b>Conditions.</b> Chromium 151 with iPhone 13 emulation (390 by 664 CSS px), cold cache, no throttling, fibre in France, 2 December 2026, 13:07 to 13:11 UTC. One walk; emulation shows no keyboard, so a real phone keyboard was not observed. Landing page, three cold loads with the same calls blocked: first paint 0.63 s median (0.56 to 0.68 s), 597 KB median (495 to 598 KB). No speed comparison with the reconstruction above, which runs locally.</p>
+      <p><b>The readout code.</b> Plain functions, no network and no model: stable assignment by hash, de-duplication by event id and then by visitor, split check, arm check on every event including revenue, revenue tied to an assigned visitor, the interval on net lead revenue per visitor and the guardrail. Twenty-two tests, among them: a visitor exposed twice counts once, a sale delivered again under a new id counts once, a sale tagged with the other arm blocks the verdict, a blocked readout shows no result, the arms of the sample size add up to its total. Code and tests: <a href="https://github.com/fred1433/guarded-funnel-walk">github.com/fred1433/guarded-funnel-walk</a>.</p>
+      <p class="caps">Captures from the walk (click to enlarge): <button type="button" class="shot inline" data-img="img/step1-nocard.jpg" data-cap="7% complete after “No thanks”: four answers fully visible">7% after “No thanks”</button></p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Checks before any live change</summary>
+    <p class="rules">Removing a consent question, and any change to what borrowers read, would go through your own compliance review first. Sources to check there: the ICO's <a href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/">guidance on storage and access technologies</a>, including <a href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/how-do-we-manage-consent-in-practice/">how to manage consent in practice</a>; the ICO's <a href="https://ico.org.uk/media2/mufgyf25/mind-your-banners-the-icos-approach-to-sats.pdf">“Mind your banners”</a>; the FCA's pages on <a href="https://www.fca.org.uk/firms/financial-promotions-adverts">financial promotions</a>. Not legal advice.</p>
+  </details>
+</section>
+</main>
+
+<footer class="foot">
+  <a class="brand" href="https://theaipipe.com" aria-label="The AI Pipe"><img src="favicon.svg" alt="" width="22" height="22"><span>The AI Pipe</span></a>
+  <p>Built by Frederic de Lavenne de Choulot. No experiment runs on your site, and this page sends nothing to it.</p>
+  <p><a class="cal" href="https://cal.theaipipe.com">Book 15 minutes to talk it through</a></p>
+</footer>
+
+<dialog id="lightbox"><figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure><button type="button" id="lb-close">Close</button></dialog>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

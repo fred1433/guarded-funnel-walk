@@ -1,0 +1,85 @@
+{
+ "url": "https://fundingfred.com/business-loans",
+ "date_utc": "2026-12-02T13:14:14Z",
+ "browser": "Chromium 151.0.7922.34, iPhone 13 emulation (390x664 CSS px)",
+ "cache": "cold, new context per run",
+ "network": "no throttling, fibre, France",
+ "trials": 3,
+ "fcp_ms": {
+  "median": 632,
+  "min": 560,
+  "max": 684
+ },
+ "dcl_ms": {
+  "median": 723,
+  "min": 610,
+  "max": 731
+ },
+ "transfer_kb": {
+  "median": 597,
+  "min": 495,
+  "max": 598
+ },
+ "runs": [
+  {
+   "fcp_ms": 560,
+   "dcl_ms": 610,
+   "load_ms": 1241,
+   "transfer_kb": 495,
+   "banner_shown": true,
+   "status": 200,
+   "final_url": "https://fundingfred.com/business-loans",
+   "guard": {
+    "attempted": 41,
+    "blocked": 4,
+    "completed_on_wire": 37,
+    "leaks": 0,
+    "websockets_opened": 0,
+    "blocked_by_reason": {
+     "method POST /api/funnel-events": 4
+    }
+   },
+   "leaks": []
+  },
+  {
+   "fcp_ms": 632,
+   "dcl_ms": 731,
+   "load_ms": 2172,
+   "transfer_kb": 597,
+   "banner_shown": true,
+   "status": 200,
+   "final_url": "https://fundingfred.com/business-loans",
+   "guard": {
+    "attempted": 50,
+    "blocked": 6,
+    "completed_on_wire": 44,
+    "leaks": 0,
+    "websockets_opened": 0,
+    "blocked_by_reason": {
+     "method POST /api/funnel-events": 6
+    }
+   },
+   "leaks": []
+  },
+  {
+   "fcp_ms": 684,
+   "dcl_ms": 723,
+   "load_ms": 835,
+   "transfer_kb": 598,
+   "banner_shown": true,
+   "status": 200,
+   "final_url": "https://fundingfred.com/business-loans",
+   "guard": {
+    "attempted": 48,
+    "blocked": 4,
+    "completed_on_wire": 44,
+    "leaks": 0,
+    "websockets_opened": 0,
+    "blocked_by_reason": {
+     "method POST /api/funnel-events": 4
+    }
+   },
+   "leaks": []
+  }
+ ]
+}

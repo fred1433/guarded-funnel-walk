@@ -1,0 +1,8 @@
+t0=time.time()
+resp = page.goto('https://fundingfred.com/business-loans', wait_until='domcontentloaded')
+page.wait_for_timeout(2500)
+out.append(f'status {resp.status} url {page.url} t={time.time()-t0:.2f}')
+out.append('redirects: ' + str([r.url for r in [resp.request.redirected_from] if r]))
+page.screenshot(path=str(work/'01_landing.png'))
+out.append(page.evaluate("""() => [...document.querySelectorAll('button, a, [role=button]')].filter(e=>{const r=e.getBoundingClientRect(); return r.width>0 && r.height>0}).slice(0,40).map(e=>e.tagName+':'+(e.innerText||'').trim().slice(0,60)+' @'+Math.round(e.getBoundingClientRect().top))"""))
+out.append(json.dumps(guard.summary()))

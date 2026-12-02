@@ -1,0 +1,15 @@
+exec(open(str(work.parent/'helpers.py')).read())
+FOLD = page.viewport_size['height']
+def above_fold():
+    return page.evaluate("(f) => [...document.querySelectorAll('button[type=submit]')].map(e=>{const r=e.getBoundingClientRect(); return {t:e.innerText.trim().replace(/\\s+/g,' ').slice(0,30), top:Math.round(r.top), bottom:Math.round(r.bottom), full: r.bottom<=f, part: r.top<f}})", FOLD)
+rec.setdefault('fold', FOLD)
+rec['step1_with_card'] = above_fold()
+page.screenshot(path=str(work/'s1_with_card.png'))
+page.screenshot(path=str(work/'s1_with_card_full.png'), full_page=True)
+tl = timeline(lambda: page.get_by_role('button', name='No thanks').click(), secs=2.5)
+for t,s in tl: out.append(f'{t} {json.dumps(s)[:300]}')
+rec['step1_after_card'] = above_fold()
+out.append(json.dumps(rec['step1_with_card'])); out.append(json.dumps(rec['step1_after_card']))
+page.screenshot(path=str(work/'s1_no_card.png'))
+out.append([c['name'] for c in ctx.cookies()])
+out.append(json.dumps(guard.summary()))

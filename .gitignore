@@ -1,0 +1,8 @@
+evidence/private/
+__pycache__/
+.pytest_cache/
+.wrangler/
+node_modules/
+site/img/
+evidence/public_pages/
+tests/.banned_local

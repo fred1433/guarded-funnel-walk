@@ -1,0 +1,5 @@
+page.get_by_text('Let me choose', exact=True).click()
+page.wait_for_timeout(1200)
+page.screenshot(path=str(work/'02_choose.png'))
+out.append(page.evaluate("""() => [...document.querySelectorAll('button, [role=switch], input[type=checkbox], label')].filter(e=>{const r=e.getBoundingClientRect(); return r.width>0 && r.height>0 && r.top<700}).map(e=>e.tagName+':'+(e.getAttribute('aria-checked')||e.checked||'')+':'+(e.innerText||e.getAttribute('aria-label')||'').trim().slice(0,80)+' @'+Math.round(e.getBoundingClientRect().top))"""))
+out.append([c['name'] for c in ctx.cookies()])
